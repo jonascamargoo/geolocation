@@ -9,8 +9,8 @@ dependencies:
     specifier: ^4.18.2
     version: 4.19.2
   mongoose:
-    specifier: ^8.24.10
-    version: 8.24.10
+    specifier: ^8.24.14
+    version: 8.24.14
 
 devDependencies:
   '@types/express':
@@ -54,8 +54,8 @@ packages:
       '@jridgewell/sourcemap-codec': 1.4.15
     dev: true
 
-  /@mongodb-js/saslprep@1.6.5:
-    resolution: {integrity: sha512-MTNAZgvIvwTvtlrO2kvvdbI2NsGwBsEvBgTOSu8QelLlqbILl5xu7HyketKDgbvfsKFVkCTbAbZrWZKEuJlJsw==}
+  /@mongodb-js/saslprep@1.6.7:
+    resolution: {integrity: sha512-yImKTTk4NWb4y8fUMg7tIQ6IZ3my4IFv3WatQzvW6wniBrMcD5kyfPzM8xo00aZsFYLFPTb3vLrTVKJEGf9B3w==}
     dependencies:
       sparse-bitfield: 3.0.3
     dev: false
@@ -725,13 +725,13 @@ packages:
       socks:
         optional: true
     dependencies:
-      '@mongodb-js/saslprep': 1.6.5
+      '@mongodb-js/saslprep': 1.6.7
       bson: 6.10.4
       mongodb-connection-string-url: 3.0.2
     dev: false
 
-  /mongoose@8.24.10:
-    resolution: {integrity: sha512-mvIBeudAZjSXteYMl66KA/2SJoTPAYqkkFLiZK5mzrquNDbDwmtvnK9azSRXKz0TWcCcc5ATG6WiOU0qsp2xNw==}
+  /mongoose@8.24.14:
+    resolution: {integrity: sha512-36tklw4dcWUY6Q/q5NB6Iaz+AnzvKwyYRHNGdBcd6eBMZYMyFIm3NyZCG+PMS90y1wQIIUPPZFR+b5GADO6jvw==}
     engines: {node: '>=16.20.1'}
     dependencies:
       bson: 6.10.4
